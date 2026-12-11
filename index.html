@@ -2574,7 +2574,8 @@ function shown(field, v) {
   if (v === undefined || v === null || v === "") return "";
   if (field.type === "yesno") return v ? "Yes" : "No";
   if (field.type === "date") return fmtDate(v);
-  if (field.type === "number" && typeof v === "number") return v.toLocaleString();
+  if (field.type === "number" && typeof v === "number")      // plain digits, no thousands separators
+    return Number.isInteger(v) ? BigInt(v).toString() : String(v).includes("e") ? v.toFixed(20).replace(/\.?0+$/, "") : String(v);
   return String(v);
 }
 
