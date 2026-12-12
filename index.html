@@ -2274,6 +2274,66 @@ store2/dist/store2.js:
   .fname { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 600; }
   .fsub { color: var(--muted); font-size: 12.5px; }
   .chev { color: var(--muted); }
+  .row2 { display: flex; gap: 8px; margin-top: 8px; align-items: center; }
+  .row2 select { width: auto; flex: 1 1 0; min-width: 0; padding: 8px 10px; font-size: 13.5px; }
+  .row2 #sortSel { flex: 1 1 auto; }
+  .toggle { flex: none; padding: 8px 12px; border-radius: 10px; border: 1px solid var(--border);
+    background: var(--card); color: var(--muted); font-weight: 600; font-size: 13.5px; }
+  .toggle.on { background: var(--grad); color: #fff; border-color: transparent; }
+  .rcard { display: block; width: 100%; text-align: left; background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; }
+  .rcard:active { background: #201f31; }
+  .rtop { display: flex; gap: 10px; align-items: flex-start; }
+  .rtop b { flex: 1; font-size: 15.5px; word-break: break-word; }
+  .badge { flex: none; font-size: 12px; font-weight: 700; color: var(--accent-light); background: #241f3d;
+    border-radius: 999px; padding: 3px 9px; }
+  .rsub { color: var(--muted); font-size: 12px; margin: 2px 0 6px; }
+  .kv { display: grid; grid-template-columns: minmax(80px, 38%) 1fr; gap: 3px 10px; font-size: 13.5px; }
+  .kv span:nth-child(odd) { color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .kv span:nth-child(even) { word-break: break-word; overflow: hidden; display: -webkit-box;
+    -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .num { font-variant-numeric: tabular-nums; }
+  mark { background: rgba(251, 191, 36, .28); color: #ffe7a3; border-radius: 3px; padding: 0 1px; }
+  .more { display: block; text-align: center; margin: 6px auto 20px; }
+
+  /* record sheet */
+  #recSheet { position: fixed; inset: 0; z-index: 15; background: rgba(5, 5, 10, .72); display: flex; align-items: flex-end; }
+  .rbody { overflow: auto; padding: 4px 14px 10px; }
+  .frow { padding: 10px 0; border-bottom: 1px solid #242338; }
+  .frow:last-child { border-bottom: 0; }
+  .flabel { color: var(--muted); font-size: 12px; font-weight: 600; letter-spacing: .02em; margin-bottom: 3px;
+    display: flex; justify-content: space-between; gap: 10px; }
+  .fval { font-size: 15px; white-space: pre-wrap; word-break: break-word; }
+  .fval.emptyv { color: #5e5c78; }
+  .mini { background: none; border: 0; color: var(--accent-light); font-weight: 600; font-size: 12px; padding: 0 0 0 10px; }
+  .rfile { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; background: var(--card);
+    border: 1px solid var(--border); border-radius: 12px; padding: 9px 11px; margin-top: 6px; }
+  .rfoot { color: var(--muted); font-size: 12px; padding: 10px 14px calc(14px + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--border); }
+  .step { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 11.5px; font-weight: 700;
+    letter-spacing: .06em; text-transform: uppercase; margin: 12px 2px 0; }
+  .step i { font-style: normal; width: 18px; height: 18px; border-radius: 50%; background: var(--grad); color: #fff;
+    display: grid; place-items: center; font-size: 11px; letter-spacing: 0; }
+  .back { font-size: 26px; line-height: 1; padding-bottom: 3px; }
+  .dcard { display: flex; gap: 14px; align-items: center; width: 100%; text-align: left; background: var(--card);
+    border: 1px solid var(--border); border-radius: 16px; padding: 14px; margin-bottom: 10px; }
+  .dcard:active { background: #201f31; }
+  .dicon { width: 48px; height: 48px; border-radius: 13px; background: var(--grad); flex: none; display: grid;
+    place-items: center; color: #fff; font-weight: 800; font-size: 16px; box-shadow: 0 4px 16px rgba(124, 92, 255, .35); }
+  .dmeta { flex: 1; min-width: 0; }
+  .dmeta b { display: block; font-size: 16px; word-break: break-word; }
+  .dmeta small { display: block; color: var(--muted); font-size: 12.5px; margin-top: 2px; }
+  .dmeta .flds { color: #77759a; font-size: 12px; margin-top: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .fchip { flex: none; padding: 7px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--card);
+    color: var(--text); font-size: 13.5px; white-space: nowrap; }
+  .fchip small { color: var(--muted); font-size: 11px; margin-left: 5px; }
+  .fchip.on { background: var(--grad); border-color: transparent; color: #fff; }
+  .fchip.on small { color: #ece6ff; }
+  .vchips .chip { padding: 5px 11px; font-size: 13px; }
+  .hero { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; margin: 2px 0 6px;
+    padding: 8px 10px; background: #17162a; border-radius: 10px; }
+  .hero span:first-child { color: var(--muted); font-size: 12.5px; flex: none; }
+  .hero span:last-child { font-weight: 700; font-size: 15px; text-align: right; word-break: break-word; }
   .empty { text-align: center; color: var(--muted); padding: 50px 20px; }
   .empty b { display: block; color: var(--text); font-size: 16px; margin-bottom: 6px; }
 
@@ -2341,24 +2401,49 @@ store2/dist/store2.js:
 <section id="vault" class="hidden">
   <header>
     <div class="toprow">
-      <div class="brand"><div class="logo">PV</div>
-        <div><b>Personal Data Vault</b><small id="sub">Attachments</small></div></div>
+      <button class="iconbtn back hidden" id="backBtn" aria-label="Back to dashboards">‹</button>
+      <div class="brand" style="flex:1; min-width:0"><div class="logo" id="logo">PV</div>
+        <div style="min-width:0"><b id="title">Personal Data Vault</b><small id="sub">Records</small></div></div>
       <div style="display:flex; gap:8px">
         <button class="iconbtn" id="reloadBtn" title="Reload from the group" aria-label="Reload">⟳</button>
         <button class="iconbtn" id="lockBtn" title="Lock" aria-label="Lock">🔒</button>
       </div>
     </div>
-    <div class="chips" id="chips"></div>
-    <div class="filters">
-      <div class="field"><span class="lens">⌕</span>
-        <input id="q" type="search" placeholder="Search file names and record details"></div>
-      <select id="fieldSel" aria-label="Attachment field"></select>
+    <div id="dashTools" class="hidden">
+      <div class="step"><i>2</i><span>Choose a field</span></div>
+      <div class="chips" id="fieldChips"></div>
+      <div class="filters">
+        <div class="field"><span class="lens">⌕</span><input id="q" type="search" placeholder="Search"></div>
+      </div>
+      <div class="chips vchips hidden" id="valueChips"></div>
+      <div class="row2">
+        <select id="sortSel" aria-label="Sort"></select>
+        <button class="toggle" id="filesOnly" type="button" title="Only records with attachments">📎 Files</button>
+      </div>
     </div>
   </header>
   <main>
-    <div class="summary" id="summary"></div>
-    <div id="results"></div>
+    <div id="homeView">
+      <div class="step" style="margin-top:0"><i>1</i><span>Choose a dashboard</span></div>
+      <div id="dashList" style="margin-top:10px"></div>
+    </div>
+    <div id="dashView" class="hidden">
+      <div class="summary" id="summary"></div>
+      <div id="results"></div>
+    </div>
   </main>
+</section>
+
+<!-- ============ Record ============ -->
+<section id="recSheet" class="hidden">
+  <div class="panel">
+    <div class="panelhead">
+      <div class="fmeta"><b id="rTitle"></b><span class="fsub" id="rSub"></span></div>
+      <button class="iconbtn" id="rClose" aria-label="Close">✕</button>
+    </div>
+    <div class="rbody" id="rBody"></div>
+    <div class="rfoot" id="rFoot"></div>
+  </div>
 </section>
 
 <!-- ============ Viewer ============ -->
@@ -2552,13 +2637,12 @@ async function tgSendToMe(name, data) {
 }
 
 /* ------------------------------------------------------------------ *
- * Data
+ * Data – every record of every dashboard, with a search index
  * ------------------------------------------------------------------ */
 let VAULT = null;          // decrypted vault.json
-let ITEMS = [];            // one entry per attachment
-let STATE = { dash: "all", field: "", q: "" };
-
-const TEXTUAL = new Set(["text", "longtext", "number", "date", "choice", "yesno"]);
+let RECS = [];             // one entry per record
+let DASHES = [];
+let STATE = { view: "home", dash: "", field: "", value: null, q: "", sort: "new", filesOnly: false, limit: 60 };
 
 function fmtSize(n) {
   if (n < 1024) return `${n} bytes`;
@@ -2570,33 +2654,88 @@ function fmtDate(iso) {
   const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso || "");
   return m ? `${m[3]}-${m[2]}-${m[1]}` : (iso || "");
 }
-function shown(field, v) {
-  if (v === undefined || v === null || v === "") return "";
-  if (field.type === "yesno") return v ? "Yes" : "No";
-  if (field.type === "date") return fmtDate(v);
-  if (field.type === "number" && typeof v === "number")      // plain digits, no thousands separators
-    return Number.isInteger(v) ? BigInt(v).toString() : String(v).includes("e") ? v.toFixed(20).replace(/\.?0+$/, "") : String(v);
-  return String(v);
+function fmtStamp(iso) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/.exec(iso || "");
+  return m ? `${m[3]}-${m[2]}-${m[1]} ${m[4]}:${m[5]}` : "";
+}
+/* Same rounding as the desktop program (half away from zero). */
+function roundTo(v, places) {
+  const s = Math.sign(v) || 1;
+  return s * Number(Math.round(Number(Math.abs(v) + "e" + places)) + "e-" + places);
+}
+function fixed(v, places) {
+  const r = roundTo(v, places);
+  return Math.abs(r) >= 1e21 ? BigInt(Math.round(r)).toString() : r.toFixed(places);
+}
+function indianGroup(digits) {                   // 1234567 → 12,34,567
+  if (digits.length <= 3) return digits;
+  let head = digits.slice(0, -3); const parts = [digits.slice(-3)];
+  while (head.length > 2) { parts.unshift(head.slice(-2)); head = head.slice(0, -2); }
+  if (head) parts.unshift(head);
+  return parts.join(",");
+}
+function fmtCurrency(v, places) {
+  const t = fixed(Math.abs(v), places), [w, f] = t.split(".");
+  return `INR ${v < 0 && Number(t) !== 0 ? "-" : ""}${indianGroup(w)}${f ? "." + f : ""}`;
+}
+function plainNumber(v) {
+  return Number.isInteger(v) ? BigInt(v).toString() : String(v).includes("e") ? v.toFixed(20).replace(/\.?0+$/, "") : String(v);
+}
+const isNum = (v) => typeof v === "number" && isFinite(v);
+/* Places set by the admin, as in the desktop program. Number fields: -1 = Auto (as typed). */
+function decimalsOf(f) {
+  if (f.type === "number" && (f.dec_v !== 1 || !Number.isInteger(f.decimals))) return -1;
+  const d = Number.isInteger(f.decimals) ? f.decimals : 2;
+  return Math.max(f.type === "number" ? -1 : 0, Math.min(10, d));
 }
 
-function buildItems() {
-  const dashes = VAULT.dashboards.filter(d => !d.deleted).sort((a, b) => (a.order - b.order) || a.created.localeCompare(b.created));
-  const byDash = Object.fromEntries(dashes.map(d => [d.id, d]));
-  const recs = Object.fromEntries(VAULT.records.filter(r => !r.deleted && byDash[r.dashboard_id]).map(r => [r.id, r]));
-  ITEMS = [];
-  for (const f of VAULT.files) {
-    const rec = recs[f.record_id];
-    if (f.deleted || !rec) continue;
-    const dash = byDash[rec.dashboard_id];
-    const field = dash.fields.find(x => x.id === f.field_id);
-    if (!field || field.deleted) continue;
-    const visible = dash.fields.filter(x => !x.deleted && TEXTUAL.has(x.type));
-    const title = visible.map(x => shown(x, rec.values[x.id])).find(Boolean) || "Untitled record";
-    const details = visible.map(x => [x.name, shown(x, rec.values[x.id])]).filter(([, v]) => v);
-    const search = [f.name, field.name, dash.name, ...details.map(([k, v]) => `${k} ${v}`)].join(" ").toLowerCase();
-    ITEMS.push({ f, rec, dash, field, title, details, search });
+/* Text shown for a value ("" = empty). Secrets come back masked. */
+function shown(field, v) {
+  if (v === undefined || v === null || v === "") return "";
+  switch (field.type) {
+    case "yesno": return v ? "Yes" : "No";
+    case "date": return fmtDate(v);
+    case "number": return !isNum(v) ? String(v) : decimalsOf(field) < 0 ? plainNumber(v) : fixed(v, decimalsOf(field));
+    case "currency": return isNum(v) ? fmtCurrency(v, decimalsOf(field)) : String(v);
+    case "float": return isNum(v) ? fixed(v, decimalsOf(field)) : String(v);
+    case "secret": return "••••••";
+    default: return String(v);
   }
-  ITEMS.sort((a, b) => (a.rec.created.localeCompare(b.rec.created)) || a.f.created.localeCompare(b.f.created));
+}
+/* Extra words a value can be found by: 1,25,000.00 also as 125000 / 125000.00; dates both ways. */
+function searchable(field, v) {
+  const t = shown(field, v);
+  if (!t || field.type === "secret") return "";
+  if (isNum(v)) return `${t} ${plainNumber(v)} ${t.replace(/^INR /, "").replace(/,/g, "")}`;
+  if (field.type === "date") return `${t} ${v}`;
+  return t;
+}
+
+function buildIndex() {
+  const dashes = VAULT.dashboards.filter(d => !d.deleted)
+    .sort((a, b) => (a.order - b.order) || a.created.localeCompare(b.created));
+  const byDash = Object.fromEntries(dashes.map(d => [d.id, d]));
+  const filesByRec = {};
+  for (const f of VAULT.files) if (!f.deleted) (filesByRec[f.record_id] = filesByRec[f.record_id] || []).push(f);
+  RECS = [];
+  for (const rec of VAULT.records) {
+    const dash = byDash[rec.dashboard_id];
+    if (rec.deleted || !dash) continue;
+    const fields = dash.fields.filter(f => !f.deleted);
+    const ids = new Set(fields.map(f => f.id));
+    const files = (filesByRec[rec.id] || []).filter(f => ids.has(f.field_id))
+      .sort((a, b) => a.created.localeCompare(b.created));
+    const per = {};                                   // field id → searchable text
+    for (const f of fields) {
+      per[f.id] = (f.type === "attachments"
+        ? files.filter(x => x.field_id === f.id).map(x => x.name).join(" ")
+        : searchable(f, rec.values[f.id])).toLowerCase();
+    }
+    const titleField = fields.find(f => !["secret", "attachments", "yesno"].includes(f.type) && shown(f, rec.values[f.id]));
+    const title = titleField ? shown(titleField, rec.values[titleField.id]) : "Untitled record";
+    RECS.push({ rec, dash, fields, files, per, title, titleField,
+                all: (dash.name + " " + Object.values(per).join(" ")).toLowerCase() });
+  }
   return dashes;
 }
 
@@ -2609,6 +2748,21 @@ function el(tag, cls, text) {
   if (cls) e.className = cls;
   if (text !== undefined) e.textContent = text;
   return e;
+}
+/* Puts text into node with the search words marked. */
+function marked(node, text, words) {
+  node.textContent = "";
+  if (!words.length || !text) { node.textContent = text; return node; }
+  const low = text.toLowerCase(); let i = 0;
+  while (i < text.length) {
+    let best = -1, len = 0;
+    for (const w of words) { const j = low.indexOf(w, i); if (j >= 0 && (best < 0 || j < best)) { best = j; len = w.length; } }
+    if (best < 0) { node.appendChild(document.createTextNode(text.slice(i))); break; }
+    if (best > i) node.appendChild(document.createTextNode(text.slice(i, best)));
+    node.appendChild(el("mark", "", text.slice(best, best + len)));
+    i = best + len;
+  }
+  return node;
 }
 
 const TYPE_COLORS = { PDF: "#ef4444", IMG: "#22c1ee", DOC: "#3b82f6", XLS: "#10b981", PPT: "#f97316",
@@ -2634,63 +2788,273 @@ function fileIcon(name, node) {
   return node;
 }
 
-let DASHES = [];
-function renderChips() {
-  const chips = $("chips"); chips.textContent = "";
-  const count = (id) => ITEMS.filter(i => id === "all" || i.dash.id === id).length;
-  for (const d of [{ id: "all", name: "All dashboards" }, ...DASHES]) {
-    const c = el("button", "chip" + (STATE.dash === d.id ? " on" : ""), d.name);
-    c.appendChild(el("span", "n", String(count(d.id))));
-    c.onclick = () => { STATE.dash = d.id; STATE.field = ""; renderChips(); renderFieldSel(); renderList(); };
-    chips.appendChild(c);
+const NUMERIC = ["number", "currency", "float"];
+const dashOf = () => DASHES.find(d => d.id === STATE.dash);
+const fieldOf = () => STATE.field ? dashOf().fields.find(f => f.id === STATE.field) : null;
+const initials = (name) => (name.match(/[A-Za-z0-9ऀ-ॿ]+/g) || ["?"]).slice(0, 2).map(w => w[0].toUpperCase()).join("");
+function syncBack() {
+  const need = !!(CURRENT || OPEN_REC || STATE.view === "dash");
+  if (tg) try { need ? tg.BackButton.show() : tg.BackButton.hide(); } catch (e) {}
+}
+
+/* ---------- Step 1: dashboards ---------- */
+function showHome() {
+  STATE.view = "home"; STATE.dash = ""; STATE.field = ""; STATE.value = null; STATE.q = ""; $("q").value = "";
+  $("homeView").classList.remove("hidden"); $("dashView").classList.add("hidden");
+  $("dashTools").classList.add("hidden"); $("backBtn").classList.add("hidden");
+  $("logo").textContent = "PV"; $("title").textContent = "Personal Data Vault";
+  const nFiles = RECS.reduce((n, r) => n + r.files.length, 0);
+  $("sub").textContent = `${DASHES.length} dashboard${DASHES.length === 1 ? "" : "s"} · ${RECS.length} record${RECS.length === 1 ? "" : "s"} · ${nFiles} file${nFiles === 1 ? "" : "s"}`;
+  const box = $("dashList"); box.textContent = "";
+  if (!DASHES.length) {
+    const e = el("div", "empty"); e.appendChild(el("b", "", "No dashboards yet"));
+    e.appendChild(el("span", "", "Create them in the desktop program (Admin → Configure dashboards) and sync."));
+    box.appendChild(e);
+  }
+  for (const d of DASHES) {
+    const recs = RECS.filter(r => r.dash.id === d.id);
+    const files = recs.reduce((n, r) => n + r.files.length, 0);
+    const last = recs.reduce((m, r) => r.rec.updated > m ? r.rec.updated : m, "");
+    const card = el("button", "dcard");
+    card.appendChild(el("div", "dicon", initials(d.name)));
+    const m = el("div", "dmeta");
+    m.appendChild(el("b", "", d.name));
+    m.appendChild(el("small", "", `${recs.length} record${recs.length === 1 ? "" : "s"} · ${files} file${files === 1 ? "" : "s"}`
+      + (last ? ` · changed ${fmtStamp(last).slice(0, 10)}` : "")));
+    m.appendChild(el("div", "flds", d.fields.filter(f => !f.deleted).map(f => f.name).join(" · ")));
+    card.appendChild(m); card.appendChild(el("span", "chev", "›"));
+    card.onclick = () => openDashboard(d.id);
+    box.appendChild(card);
+  }
+  window.scrollTo(0, 0);
+  syncBack();
+}
+
+/* ---------- Step 2: one dashboard, choose a field ---------- */
+function openDashboard(id) {
+  STATE.view = "dash"; STATE.dash = id; STATE.field = ""; STATE.value = null; STATE.q = ""; STATE.limit = 60;
+  STATE.sort = "new"; $("q").value = "";
+  const d = dashOf();
+  $("homeView").classList.add("hidden"); $("dashView").classList.remove("hidden");
+  $("dashTools").classList.remove("hidden"); $("backBtn").classList.remove("hidden");
+  $("logo").textContent = initials(d.name); $("title").textContent = d.name;
+  const n = RECS.filter(r => r.dash.id === id).length;
+  $("sub").textContent = `${n} record${n === 1 ? "" : "s"}`;
+  renderFieldChips(); renderTools(); renderList();
+  window.scrollTo(0, 0);
+  syncBack();
+}
+
+function renderFieldChips() {
+  const d = dashOf(), box = $("fieldChips"); box.textContent = "";
+  const all = el("button", "fchip" + (STATE.field ? "" : " on"), "All fields");
+  all.onclick = () => chooseField("");
+  box.appendChild(all);
+  for (const f of d.fields.filter(f => !f.deleted && f.type !== "secret")) {
+    const c = el("button", "fchip" + (STATE.field === f.id ? " on" : ""), f.name);
+    c.appendChild(el("small", "", (FIELD_LABELS[f.type] || f.type)));
+    c.onclick = () => chooseField(f.id);
+    box.appendChild(c);
   }
 }
-function renderFieldSel() {
-  const sel = $("fieldSel"); sel.textContent = "";
-  sel.appendChild(el("option", "", "All fields")).value = "";
-  const seen = new Map();
-  for (const i of ITEMS) if (STATE.dash === "all" || i.dash.id === STATE.dash)
-    seen.set(i.field.id, STATE.dash === "all" ? `${i.dash.name} · ${i.field.name}` : i.field.name);
-  for (const [id, name] of seen) { const o = el("option", "", name); o.value = id; sel.appendChild(o); }
-  sel.value = STATE.field;
-  sel.classList.toggle("hidden", seen.size < 2);
+const FIELD_LABELS = { text: "Text", longtext: "Notes", number: "123", currency: "INR", float: "0.00", date: "Date",
+  yesno: "Yes/No", choice: "List", attachments: "Files" };
+
+function chooseField(id) {
+  STATE.field = id; STATE.value = null; STATE.limit = 60;
+  const f = fieldOf();
+  if (f && STATE.sort === "new") STATE.sort = "asc";         // sort by the chosen field
+  if (!f && (STATE.sort === "asc" || STATE.sort === "desc")) STATE.sort = "new";
+  renderFieldChips(); renderTools(); renderList();
 }
-function renderList() {
+
+/* value chips for list-type fields, search hint and sort labels */
+function renderTools() {
+  const f = fieldOf();
+  $("q").placeholder = f ? `Search in ${f.name}` + (NUMERIC.includes(f.type) ? " (e.g. 125000)" : f.type === "date" ? " (e.g. 31-03-2027)" : "")
+                         : "Search all fields of this dashboard";
+  const vbox = $("valueChips"); vbox.textContent = "";
+  const listy = f && (f.type === "choice" || f.type === "yesno");
+  vbox.classList.toggle("hidden", !listy);
+  if (listy) {
+    const counts = new Map();
+    for (const r of RECS.filter(r => r.dash.id === STATE.dash)) {
+      const t = shown(f, r.rec.values[f.id]) || (f.type === "yesno" ? "No" : "—");
+      counts.set(t, (counts.get(t) || 0) + 1);
+    }
+    const order = f.type === "choice" ? [...(f.options || []), ...[...counts.keys()].filter(k => !(f.options || []).includes(k))]
+                                      : ["Yes", "No"];
+    for (const v of [null, ...order.filter(v => counts.has(v))]) {
+      const c = el("button", "chip" + (STATE.value === v ? " on" : ""), v === null ? "Any" : v);
+      if (v !== null) c.appendChild(el("span", "n", String(counts.get(v))));
+      c.onclick = () => { STATE.value = v; STATE.limit = 60; renderTools(); renderList(); };
+      vbox.appendChild(c);
+    }
+  }
+  const num = f && NUMERIC.includes(f.type), dt = f && f.type === "date";
+  const opts = [["new", "Newest"], ["old", "Oldest"],
+    ["asc", f ? (num ? "Low → High" : dt ? "Earliest" : "A → Z") : "A → Z"],
+    ["desc", f ? (num ? "High → Low" : dt ? "Latest" : "Z → A") : "Z → A"]];
+  const sel = $("sortSel"); sel.textContent = "";
+  for (const [v, label] of opts) { const o = el("option", "", (f && (v === "asc" || v === "desc") ? `${f.name}: ` : "") + label); o.value = v; sel.appendChild(o); }
+  sel.value = STATE.sort;
+}
+
+function sortKey(r, f) {
+  const v = r.rec.values[f.id];
+  if (f.type === "attachments") return r.files.filter(x => x.field_id === f.id).map(x => x.name).join(" ").toLowerCase();
+  if (NUMERIC.includes(f.type)) return isNum(v) ? v : null;
+  if (f.type === "yesno") return v ? 1 : 0;
+  const t = f.type === "date" ? (v || "") : shown(f, v);
+  return t === "" ? null : t;
+}
+
+function matches() {
   const words = STATE.q.toLowerCase().split(/\s+/).filter(Boolean);
-  const list = ITEMS.filter(i => (STATE.dash === "all" || i.dash.id === STATE.dash)
-    && (!STATE.field || i.field.id === STATE.field) && words.every(w => i.search.includes(w)));
-  const groups = new Map();
-  for (const i of list) { if (!groups.has(i.rec.id)) groups.set(i.rec.id, []); groups.get(i.rec.id).push(i); }
-  $("summary").textContent = `${list.length} attachment${list.length === 1 ? "" : "s"} · ${groups.size} record${groups.size === 1 ? "" : "s"}`;
+  const f = fieldOf();
+  let list = RECS.filter(r => r.dash.id === STATE.dash && (!STATE.filesOnly || r.files.length)
+    && (STATE.value === null || (shown(f, r.rec.values[f.id]) || (f.type === "yesno" ? "No" : "—")) === STATE.value)
+    && words.every(w => (f ? (r.per[f.id] || "") : r.all).includes(w)));
+  const by = f || null;
+  const cmpVal = (a, b) => {
+    if (a === null && b === null) return 0;
+    if (a === null) return 1; if (b === null) return -1;          // empty values last
+    return typeof a === "number" && typeof b === "number" ? a - b
+      : String(a).localeCompare(String(b), undefined, { numeric: true, sensitivity: "base" });
+  };
+  const cmp = {
+    new: (a, b) => b.rec.updated.localeCompare(a.rec.updated),
+    old: (a, b) => a.rec.created.localeCompare(b.rec.created),
+    asc: (a, b) => by ? cmpVal(sortKey(a, by), sortKey(b, by)) : cmpVal(a.title, b.title),
+    desc: (a, b) => {
+      const x = by ? sortKey(a, by) : a.title, y = by ? sortKey(b, by) : b.title;
+      return x === null || y === null ? cmpVal(x, y) : -cmpVal(x, y);
+    },
+  }[STATE.sort];
+  return { list: list.sort(cmp), words, f };
+}
+
+/* ---------- records of the dashboard ---------- */
+function renderList() {
+  const { list, words, f } = matches();
+  const total = RECS.filter(r => r.dash.id === STATE.dash).length;
+  $("summary").textContent = (list.length === total ? `${total} record${total === 1 ? "" : "s"}` : `${list.length} of ${total} records`)
+    + (STATE.q ? ` · “${STATE.q.trim()}”` : "") + (STATE.value !== null ? ` · ${f.name}: ${STATE.value}` : "");
   const box = $("results"); box.textContent = "";
   if (!list.length) {
     const e = el("div", "empty");
-    e.appendChild(el("b", "", ITEMS.length ? "Nothing matches" : "No attachments yet"));
-    e.appendChild(el("span", "", ITEMS.length ? "Try another word, dashboard or field."
-      : "Add attachments in the desktop program and sync."));
+    e.appendChild(el("b", "", total ? "Nothing matches" : "No records yet"));
+    e.appendChild(el("span", "", total ? (f ? `Try another word, or choose “All fields”.` : "Try another word.")
+                                        : "Add records in the desktop program and sync."));
     box.appendChild(e); return;
   }
-  for (const items of groups.values()) {
-    const first = items[0], card = el("div", "rec"), head = el("div", "rechead");
-    head.appendChild(el("b", "", first.title));
-    const others = first.details.slice(1, 3).map(([, v]) => v);
-    head.appendChild(el("small", "", [first.dash.name, ...others].join(" · ")));
-    card.appendChild(head);
-    for (const i of items) {
-      const row = el("button", "file");
-      row.appendChild(fileIcon(i.f.name));
-      const meta = el("div", "fmeta");
-      meta.appendChild(el("span", "fname", i.f.name));
-      const ready = i.f.tg_msg_id ? "" : " · not uploaded yet";
-      meta.appendChild(el("span", "fsub", `${i.field.name} · ${fmtSize(i.f.size || 0)}${ready}`));
-      row.appendChild(meta);
-      row.appendChild(el("span", "chev", "›"));
-      row.onclick = () => openViewer(i);
-      card.appendChild(row);
+  for (const r of list.slice(0, STATE.limit)) {
+    const card = el("button", "rcard");
+    const top = el("div", "rtop");
+    top.appendChild(marked(el("b"), r.title, f && f !== r.titleField ? [] : words));
+    if (r.files.length) top.appendChild(el("span", "badge", `📎 ${r.files.length}`));
+    card.appendChild(top);
+    card.appendChild(el("div", "rsub", fmtStamp(r.rec.updated)));
+    // the chosen field, big
+    if (f && f !== r.titleField) {
+      const hero = el("div", "hero");
+      hero.appendChild(el("span", "", f.name));
+      const text = f.type === "attachments" ? r.files.filter(x => x.field_id === f.id).map(x => x.name).join(", ")
+                                            : shown(f, r.rec.values[f.id]);
+      marked(hero.appendChild(el("span", NUMERIC.includes(f.type) ? "num" : "")), text || "—", words);
+      card.appendChild(hero);
     }
+    // a few more fields: the ones that matched, then the table columns
+    const cand = r.fields.filter(x => x !== r.titleField && x !== f && !["secret", "attachments"].includes(x.type)
+      && shown(x, r.rec.values[x.id]));
+    const hit = !f && words.length ? cand.filter(x => words.some(w => r.per[x.id].includes(w))) : [];
+    const pick = [...hit, ...cand.filter(x => !hit.includes(x) && x.in_table)].slice(0, f ? 2 : 4);
+    const fileHit = !f && words.length ? r.files.filter(x => words.some(w => x.name.toLowerCase().includes(w))) : [];
+    if (pick.length || fileHit.length) {
+      const kv = el("div", "kv");
+      for (const x of pick) {
+        kv.appendChild(el("span", "", x.name));
+        marked(kv.appendChild(el("span", NUMERIC.includes(x.type) ? "num" : "")), shown(x, r.rec.values[x.id]), f ? [] : words);
+      }
+      if (fileHit.length) {
+        kv.appendChild(el("span", "", "File"));
+        marked(kv.appendChild(el("span")), fileHit.map(x => x.name).join(", "), words);
+      }
+      card.appendChild(kv);
+    }
+    card.onclick = () => openRecord(r);
     box.appendChild(card);
   }
+  if (list.length > STATE.limit) {
+    const more = el("button", "btn more", `Show ${Math.min(60, list.length - STATE.limit)} more`);
+    more.onclick = () => { STATE.limit += 60; renderList(); };
+    box.appendChild(more);
+  }
 }
+
+/* ------------------------------------------------------------------ *
+ * Record – every field
+ * ------------------------------------------------------------------ */
+let OPEN_REC = null;
+function copyText(t) {
+  const done = () => toast("Copied");
+  if (navigator.clipboard) navigator.clipboard.writeText(t).then(done, () => toast("Could not copy"));
+}
+function openRecord(r) {
+  OPEN_REC = r;
+  $("rTitle").textContent = r.title;
+  $("rSub").textContent = r.dash.name;
+  const body = $("rBody"); body.textContent = "";
+  for (const f of r.fields) {
+    const row = el("div", "frow"), label = el("div", "flabel"), v = r.rec.values[f.id];
+    label.appendChild(el("span", "", f.name));
+    row.appendChild(label);
+    if (f.type === "attachments") {
+      const files = r.files.filter(x => x.field_id === f.id);
+      if (!files.length) row.appendChild(el("div", "fval emptyv", "No files"));
+      for (const x of files) {
+        const b = el("button", "rfile");
+        b.appendChild(fileIcon(x.name));
+        const m = el("div", "fmeta");
+        m.appendChild(el("span", "fname", x.name));
+        m.appendChild(el("span", "fsub", fmtSize(x.size || 0) + (x.tg_msg_id ? "" : " · not uploaded yet")));
+        b.appendChild(m); b.appendChild(el("span", "chev", "›"));
+        b.onclick = () => openViewer({ f: x, rec: r.rec, dash: r.dash, field: f, details: [] });
+        row.appendChild(b);
+      }
+    } else {
+      const text = shown(f, v);
+      const val = el("div", "fval" + (text ? "" : " emptyv") + (["number", "currency", "float"].includes(f.type) ? " num" : ""),
+                     text || "—");
+      row.appendChild(val);
+      if (text) {
+        const real = f.type === "secret" ? String(v) : text;
+        const tools = el("span");
+        if (f.type === "secret") {
+          const show = el("button", "mini", "Show");
+          show.onclick = () => { const hidden = val.textContent === "••••••";
+            val.textContent = hidden ? real : "••••••"; show.textContent = hidden ? "Hide" : "Show"; };
+          tools.appendChild(show);
+        }
+        const cp = el("button", "mini", "Copy");
+        cp.onclick = () => copyText(f.type === "currency" && isNum(v) ? fixed(v, decimalsOf(f)) : real);
+        tools.appendChild(cp);
+        label.appendChild(tools);
+      }
+    }
+    body.appendChild(row);
+  }
+  $("rFoot").textContent = `Created ${fmtStamp(r.rec.created)} · Last changed ${fmtStamp(r.rec.updated)}`;
+  $("recSheet").classList.remove("hidden");
+  body.scrollTop = 0;
+  syncBack();
+}
+function closeRecord() {
+  $("recSheet").classList.add("hidden"); $("rBody").textContent = ""; OPEN_REC = null;
+  syncBack();
+}
+$("rClose").onclick = closeRecord;
+$("recSheet").onclick = (e) => { if (e.target.id === "recSheet") closeRecord(); };
 
 /* ------------------------------------------------------------------ *
  * Viewer
@@ -2706,19 +3070,18 @@ function closeViewer() {
   $("preview").textContent = "";
   if (BLOB_URL) URL.revokeObjectURL(BLOB_URL);
   BLOB_URL = null; CURRENT = null;
-  if (tg) try { tg.BackButton.hide(); } catch (e) {}
+  syncBack();
 }
 
 async function openViewer(item) {
   closeViewer();
   CURRENT = { item, data: null };
   $("sheet").classList.remove("hidden");
-  if (tg) try { tg.BackButton.show(); } catch (e) {}
+  syncBack();
   fileIcon(item.f.name, $("vIcon"));
   $("vName").textContent = item.f.name;
   $("vSub").textContent = `${item.dash.name} · ${item.field.name} · ${fmtSize(item.f.size || 0)}`;
-  const dl = $("details"); dl.textContent = "";
-  for (const [k, v] of item.details) { dl.appendChild(el("dt", "", k)); dl.appendChild(el("dd", "", v)); }
+  $("details").textContent = "";
   $("dlBtn").disabled = $("sendBtn").disabled = true;
   const pv = $("preview"); pv.textContent = "";
   if (!item.f.tg_msg_id) {
@@ -2775,7 +3138,8 @@ $("sendBtn").onclick = async () => {
 };
 $("closeBtn").onclick = closeViewer;
 $("sheet").onclick = (e) => { if (e.target.id === "sheet") closeViewer(); };
-if (tg) try { tg.BackButton.onClick(closeViewer); } catch (e) {}
+function goBack() { if (CURRENT) closeViewer(); else if (OPEN_REC) closeRecord(); else if (STATE.view === "dash") showHome(); }
+if (tg) try { tg.BackButton.onClick(goBack); } catch (e) {}
 
 function toast(msg) {
   const t = el("div", "toast", msg); document.body.appendChild(t);
@@ -2793,10 +3157,14 @@ async function openVault() {
   const raw = RAW_LIST;
   const json = hasMagic(raw) ? await decrypt(raw) : raw;    // lists from version 1.0 were plain
   VAULT = JSON.parse(td.decode(json));
-  DASHES = buildItems();
-  $("sub").textContent = `${DASHES.length} dashboard${DASHES.length === 1 ? "" : "s"} · ${ITEMS.length} attachments`;
-  if (STATE.dash !== "all" && !DASHES.some(d => d.id === STATE.dash)) STATE.dash = "all";
-  renderChips(); renderFieldSel(); renderList();
+  DASHES = buildIndex();
+  const d = STATE.view === "dash" && dashOf();
+  if (!d) { showHome(); return; }
+  if (STATE.field && !fieldOf()) STATE.field = "";              // field removed meanwhile
+  const keep = { field: STATE.field, value: STATE.value, q: STATE.q, sort: STATE.sort };
+  openDashboard(d.id);                                          // reload keeps your place
+  Object.assign(STATE, keep); $("q").value = keep.q;
+  renderFieldChips(); renderTools(); renderList();
 }
 
 async function prepareLock() {
@@ -2854,15 +3222,18 @@ $("forgetBtn").onclick = async () => {
   await prepareLock(); toast("Saved Telegram details removed from this device.");
 };
 $("lockBtn").onclick = () => {
-  closeViewer(); KEYS = null; VAULT = null; ITEMS = []; RAW_LIST = null; $("results").textContent = "";
+  closeViewer(); closeRecord(); KEYS = null; VAULT = null; RECS = []; RAW_LIST = null; $("results").textContent = "";
+  $("dashList").textContent = ""; STATE.view = "home"; STATE.dash = ""; syncBack();
   $("vault").classList.add("hidden"); $("lock").classList.remove("hidden"); prepareLock(); $("key").focus();
 };
 $("reloadBtn").onclick = async () => {
   try { await loadList(); await openVault(); toast("Up to date with the group."); }
   catch (e) { toast(e.message === "wrong-key" ? "The list in the group uses another vault key." : friendly(e)); }
 };
-$("q").oninput = (e) => { STATE.q = e.target.value; renderList(); };
-$("fieldSel").onchange = (e) => { STATE.field = e.target.value; renderList(); };
+$("q").oninput = (e) => { STATE.q = e.target.value; STATE.limit = 60; renderList(); };
+$("sortSel").onchange = (e) => { STATE.sort = e.target.value; renderList(); };
+$("backBtn").onclick = showHome;
+$("filesOnly").onclick = () => { STATE.filesOnly = !STATE.filesOnly; $("filesOnly").classList.toggle("on", STATE.filesOnly); renderList(); };
 document.addEventListener("visibilitychange", () => {   // lock after 5 minutes in the background
   if (document.hidden) window._hiddenAt = Date.now();
   else if (window._hiddenAt && Date.now() - window._hiddenAt > 300000 && KEYS) $("lockBtn").click();
