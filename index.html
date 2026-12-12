@@ -2198,6 +2198,15 @@ store2/dist/store2.js:
     --accent: #7c5cff; --accent2: #c14cff; --accent-light: #b9a6ff;
     --ok: #34d399; --warn: #fbbf24; --danger: #ff5c7a;
     --grad: linear-gradient(135deg, var(--accent), var(--accent2));
+    --hover: var(--hover); --line: var(--line); --hero: var(--hero); --badge: var(--badge); --faint: var(--faint); --sub: var(--sub);
+    --mark: rgba(251, 191, 36, .28); --marktext: #ffe7a3; --shade: var(--shade);
+  }
+  html.light {
+    --bg: #f5f4fb; --sidebar: #ffffff; --card: #ffffff; --card2: #efedf8;
+    --input: #ffffff; --border: #dcd9ec; --text: #1d1b2e; --muted: #6b6886; --accent-light: #6a4cf0;
+    --ok: #0f9f6e; --warn: #b7791f; --danger: #d6375a;
+    --hover: #f0eefa; --line: #ebe9f5; --hero: #f1effb; --badge: #ece7ff; --faint: #a3a0bb; --sub: #8a87a3;
+    --mark: rgba(251, 191, 36, .45); --marktext: #5a3d00; --shade: rgba(20, 18, 40, .45);
   }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html, body { margin: 0; background: var(--bg); color: var(--text);
@@ -2230,7 +2239,7 @@ store2/dist/store2.js:
   .btn { border: 1px solid var(--border); background: var(--card2); border-radius: 10px;
     padding: 10px 16px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px;
     justify-content: center; }
-  .btn:active { background: #1a1928; }
+  .btn:active { background: var(--hover); }
   .btn.accent { background: var(--grad); border: 0; color: #fff; }
   .btn.wide { width: 100%; margin-top: 12px; padding: 12px; }
   .btn:disabled { opacity: .55; }
@@ -2238,6 +2247,7 @@ store2/dist/store2.js:
   .setupnote { margin-top: 4px !important; }
   .status { font-size: 12.5px; min-height: 16px; }
   .linkbtn { background: none; border: 0; color: var(--accent-light); padding: 10px 0 0; font-size: 13px; }
+  .ver { color: var(--faint); font-size: 11.5px; text-align: center; margin-top: 14px; }
   .error { color: var(--danger); font-size: 13px; min-height: 18px; margin-top: 10px; }
 
   /* main */
@@ -2266,8 +2276,8 @@ store2/dist/store2.js:
   .rechead b { display: block; font-size: 15.5px; word-break: break-word; }
   .rechead small { color: var(--muted); font-size: 12.5px; }
   .file { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left;
-    background: none; border: 0; border-top: 1px solid #242338; padding: 11px 14px; }
-  .file:active { background: #201f31; }
+    background: none; border: 0; border-top: 1px solid var(--line); padding: 11px 14px; }
+  .file:active { background: var(--hover); }
   .ficon { width: 38px; height: 38px; border-radius: 10px; flex: none; display: grid; place-items: center;
     font-size: 10.5px; font-weight: 800; color: #fff; letter-spacing: .03em; }
   .fmeta { min-width: 0; flex: 1; }
@@ -2282,10 +2292,10 @@ store2/dist/store2.js:
   .toggle.on { background: var(--grad); color: #fff; border-color: transparent; }
   .rcard { display: block; width: 100%; text-align: left; background: var(--card); border: 1px solid var(--border);
     border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; }
-  .rcard:active { background: #201f31; }
+  .rcard:active { background: var(--hover); }
   .rtop { display: flex; gap: 10px; align-items: flex-start; }
   .rtop b { flex: 1; font-size: 15.5px; word-break: break-word; }
-  .badge { flex: none; font-size: 12px; font-weight: 700; color: var(--accent-light); background: #241f3d;
+  .badge { flex: none; font-size: 12px; font-weight: 700; color: var(--accent-light); background: var(--badge);
     border-radius: 999px; padding: 3px 9px; }
   .rsub { color: var(--muted); font-size: 12px; margin: 2px 0 6px; }
   .kv { display: grid; grid-template-columns: minmax(80px, 38%) 1fr; gap: 3px 10px; font-size: 13.5px; }
@@ -2293,18 +2303,18 @@ store2/dist/store2.js:
   .kv span:nth-child(even) { word-break: break-word; overflow: hidden; display: -webkit-box;
     -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
   .num { font-variant-numeric: tabular-nums; }
-  mark { background: rgba(251, 191, 36, .28); color: #ffe7a3; border-radius: 3px; padding: 0 1px; }
+  mark { background: var(--mark); color: var(--marktext); border-radius: 3px; padding: 0 1px; }
   .more { display: block; text-align: center; margin: 6px auto 20px; }
 
   /* record sheet */
-  #recSheet { position: fixed; inset: 0; z-index: 15; background: rgba(5, 5, 10, .72); display: flex; align-items: flex-end; }
+  #recSheet { position: fixed; inset: 0; z-index: 15; background: var(--shade); display: flex; align-items: flex-end; }
   .rbody { overflow: auto; padding: 4px 14px 10px; }
-  .frow { padding: 10px 0; border-bottom: 1px solid #242338; }
+  .frow { padding: 10px 0; border-bottom: 1px solid var(--line); }
   .frow:last-child { border-bottom: 0; }
   .flabel { color: var(--muted); font-size: 12px; font-weight: 600; letter-spacing: .02em; margin-bottom: 3px;
     display: flex; justify-content: space-between; gap: 10px; }
   .fval { font-size: 15px; white-space: pre-wrap; word-break: break-word; }
-  .fval.emptyv { color: #5e5c78; }
+  .fval.emptyv { color: var(--faint); }
   .mini { background: none; border: 0; color: var(--accent-light); font-weight: 600; font-size: 12px; padding: 0 0 0 10px; }
   .rfile { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; background: var(--card);
     border: 1px solid var(--border); border-radius: 12px; padding: 9px 11px; margin-top: 6px; }
@@ -2317,13 +2327,13 @@ store2/dist/store2.js:
   .back { font-size: 26px; line-height: 1; padding-bottom: 3px; }
   .dcard { display: flex; gap: 14px; align-items: center; width: 100%; text-align: left; background: var(--card);
     border: 1px solid var(--border); border-radius: 16px; padding: 14px; margin-bottom: 10px; }
-  .dcard:active { background: #201f31; }
+  .dcard:active { background: var(--hover); }
   .dicon { width: 48px; height: 48px; border-radius: 13px; background: var(--grad); flex: none; display: grid;
     place-items: center; color: #fff; font-weight: 800; font-size: 16px; box-shadow: 0 4px 16px rgba(124, 92, 255, .35); }
   .dmeta { flex: 1; min-width: 0; }
   .dmeta b { display: block; font-size: 16px; word-break: break-word; }
   .dmeta small { display: block; color: var(--muted); font-size: 12.5px; margin-top: 2px; }
-  .dmeta .flds { color: #77759a; font-size: 12px; margin-top: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .dmeta .flds { color: var(--sub); font-size: 12px; margin-top: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .fchip { flex: none; padding: 7px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--card);
     color: var(--text); font-size: 13.5px; white-space: nowrap; }
   .fchip small { color: var(--muted); font-size: 11px; margin-left: 5px; }
@@ -2331,14 +2341,14 @@ store2/dist/store2.js:
   .fchip.on small { color: #ece6ff; }
   .vchips .chip { padding: 5px 11px; font-size: 13px; }
   .hero { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; margin: 2px 0 6px;
-    padding: 8px 10px; background: #17162a; border-radius: 10px; }
+    padding: 8px 10px; background: var(--hero); border-radius: 10px; }
   .hero span:first-child { color: var(--muted); font-size: 12.5px; flex: none; }
   .hero span:last-child { font-weight: 700; font-size: 15px; text-align: right; word-break: break-word; }
   .empty { text-align: center; color: var(--muted); padding: 50px 20px; }
   .empty b { display: block; color: var(--text); font-size: 16px; margin-bottom: 6px; }
 
   /* viewer sheet */
-  #sheet { position: fixed; inset: 0; z-index: 20; background: rgba(5, 5, 10, .72);
+  #sheet { position: fixed; inset: 0; z-index: 20; background: var(--shade);
     display: flex; align-items: flex-end; }
   .panel { width: 100%; max-height: 94vh; background: var(--bg); border-top: 1px solid var(--border);
     border-radius: 18px 18px 0 0; display: flex; flex-direction: column; overflow: hidden; }
@@ -2365,9 +2375,43 @@ store2/dist/store2.js:
   .spinner { width: 22px; height: 22px; border: 3px solid rgba(255,255,255,.25); border-top-color: #fff;
     border-radius: 50%; animation: spin .8s linear infinite; }
   @keyframes spin { to { transform: rotate(360deg); } }
+
+  /* v1.5 */
+  .section { color: var(--muted); font-size: 11.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+    margin: 18px 2px 8px; }
+  .remind { display: flex; gap: 12px; align-items: center; width: 100%; text-align: left; background: var(--card);
+    border: 1px solid var(--border); border-left: 4px solid var(--warn); border-radius: 12px; padding: 10px 12px;
+    margin-bottom: 8px; }
+  .remind.over { border-left-color: var(--danger); } .remind.later { border-left-color: var(--border); }
+  .remind .when { flex: none; font-weight: 700; font-size: 13px; color: var(--warn); }
+  .remind.over .when { color: var(--danger); } .remind.later .when { color: var(--muted); }
+  .remind:active, .recent:active { background: var(--hover); }
+  .recent { display: flex; gap: 10px; align-items: center; width: 100%; text-align: left; background: none; border: 0;
+    border-bottom: 1px solid var(--line); padding: 10px 4px; }
+  .recent .dot, .ddot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+  .hint { color: var(--faint); font-size: 12px; margin-top: 3px; }
+  .thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px; margin-top: 8px; }
+  .thumb { aspect-ratio: 1; border-radius: 10px; border: 1px solid var(--border); background: var(--input) center/cover no-repeat;
+    padding: 0; display: grid; place-items: center; color: var(--muted); font-size: 11px; overflow: hidden; }
+  #ptr { position: fixed; top: 0; left: 50%; transform: translate(-50%, -48px); z-index: 40; background: var(--card);
+    border: 1px solid var(--border); border-radius: 999px; padding: 7px 14px; font-size: 13px; font-weight: 600;
+    color: var(--muted); transition: transform .15s; box-shadow: 0 4px 18px rgba(0,0,0,.25); }
+  #tour { position: fixed; inset: 0; z-index: 50; background: var(--shade); display: grid; place-items: center; padding: 22px; }
+  #tour .tcard { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 22px; max-width: 360px; }
+  #tour .tbig { font-size: 40px; text-align: center; }
+  #tour h3 { margin: 8px 0 6px; text-align: center; }
+  #tour p { color: var(--muted); margin: 0 0 16px; text-align: center; font-size: 14px; }
+  #tour .dots { text-align: center; color: var(--faint); letter-spacing: 4px; margin-bottom: 10px; }
 </style>
 </head>
 <body>
+
+<div id="tour" class="hidden"><div class="tcard">
+  <div class="tbig" id="tourIcon"></div><h3 id="tourTitle"></h3><p id="tourText"></p>
+  <div class="dots" id="tourDots"></div>
+  <button class="btn accent wide" id="tourNext" type="button">Next</button>
+  <button class="linkbtn" id="tourSkip" type="button" style="display:block;margin:6px auto 0">Skip</button>
+</div></div>
 
 <!-- ============ Lock screen ============ -->
 <section id="lock">
@@ -2394,6 +2438,7 @@ store2/dist/store2.js:
     <div class="error" id="lockError"></div>
     <div class="status muted" id="lockStatus"></div>
     <button type="button" class="linkbtn hidden" id="forgetBtn">Forget this device's saved Telegram details</button>
+    <div class="ver" id="ver">Mini App version 1.5 · 12-12-2026</div>
   </div>
 </section>
 
@@ -2423,9 +2468,12 @@ store2/dist/store2.js:
     </div>
   </header>
   <main>
+    <div id="ptr">↓ Pull to refresh</div>
     <div id="homeView">
-      <div class="step" style="margin-top:0"><i>1</i><span>Choose a dashboard</span></div>
+      <div id="upcoming"></div>
+      <div class="step"><i>1</i><span>Choose a dashboard</span></div>
       <div id="dashList" style="margin-top:10px"></div>
+      <div id="recentBox"></div>
     </div>
     <div id="dashView" class="hidden">
       <div class="summary" id="summary"></div>
@@ -2472,8 +2520,21 @@ const tg = window.Telegram && window.Telegram.WebApp;
 if (tg) {
   tg.ready();
   tg.expand();
-  try { tg.setHeaderColor("#0e0d16"); tg.setBackgroundColor("#14131f"); } catch (e) {}
 }
+/* Light or dark, following Telegram's own theme */
+function applyScheme() {
+  const light = tg ? tg.colorScheme === "light" : matchMedia("(prefers-color-scheme: light)").matches;
+  document.documentElement.classList.toggle("light", light);
+  try { tg.setHeaderColor(light ? "#ffffff" : "#0e0d16"); tg.setBackgroundColor(light ? "#f5f4fb" : "#14131f"); } catch (e) {}
+}
+applyScheme();
+if (tg) try { tg.onEvent("themeChanged", applyScheme); } catch (e) {}
+/* Small, non-secret preferences on this device: last field per dashboard, recently opened record ids,
+   the tour. Only random ids are kept – no names or values. */
+const prefs = {
+  get(k, d) { try { const v = localStorage.getItem("pv_" + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem("pv_" + k, JSON.stringify(v)); } catch (e) {} },
+};
 const haptic = (t) => { try { tg.HapticFeedback.notificationOccurred(t); } catch (e) {} };
 
 /* ------------------------------------------------------------------ *
@@ -2791,6 +2852,15 @@ function fileIcon(name, node) {
 const NUMERIC = ["number", "currency", "float"];
 const dashOf = () => DASHES.find(d => d.id === STATE.dash);
 const fieldOf = () => STATE.field ? dashOf().fields.find(f => f.id === STATE.field) : null;
+const dashIcon = (d) => d.icon || initials(d.name);
+const dashColor = (d) => /^#[0-9a-f]{6}$/i.test(d.color || "") ? d.color : "#7c5cff";
+function iconBox(d, cls) {
+  const b = el("div", cls, dashIcon(d));
+  b.style.background = `linear-gradient(135deg, ${dashColor(d)}, ${dashColor(d)}bb)`;
+  b.style.boxShadow = `0 4px 16px ${dashColor(d)}55`;
+  if (d.icon) b.style.fontSize = cls === "dicon" ? "24px" : "20px";
+  return b;
+}
 const initials = (name) => (name.match(/[A-Za-z0-9ऀ-ॿ]+/g) || ["?"]).slice(0, 2).map(w => w[0].toUpperCase()).join("");
 function syncBack() {
   const need = !!(CURRENT || OPEN_REC || STATE.view === "dash");
@@ -2802,7 +2872,8 @@ function showHome() {
   STATE.view = "home"; STATE.dash = ""; STATE.field = ""; STATE.value = null; STATE.q = ""; $("q").value = "";
   $("homeView").classList.remove("hidden"); $("dashView").classList.add("hidden");
   $("dashTools").classList.add("hidden"); $("backBtn").classList.add("hidden");
-  $("logo").textContent = "PV"; $("title").textContent = "Personal Data Vault";
+  const logo = $("logo"); logo.textContent = "PV"; logo.style.background = ""; logo.style.fontSize = "";
+  $("title").textContent = "Personal Data Vault";
   const nFiles = RECS.reduce((n, r) => n + r.files.length, 0);
   $("sub").textContent = `${DASHES.length} dashboard${DASHES.length === 1 ? "" : "s"} · ${RECS.length} record${RECS.length === 1 ? "" : "s"} · ${nFiles} file${nFiles === 1 ? "" : "s"}`;
   const box = $("dashList"); box.textContent = "";
@@ -2816,7 +2887,7 @@ function showHome() {
     const files = recs.reduce((n, r) => n + r.files.length, 0);
     const last = recs.reduce((m, r) => r.rec.updated > m ? r.rec.updated : m, "");
     const card = el("button", "dcard");
-    card.appendChild(el("div", "dicon", initials(d.name)));
+    card.appendChild(iconBox(d, "dicon"));
     const m = el("div", "dmeta");
     m.appendChild(el("b", "", d.name));
     m.appendChild(el("small", "", `${recs.length} record${recs.length === 1 ? "" : "s"} · ${files} file${files === 1 ? "" : "s"}`
@@ -2826,6 +2897,7 @@ function showHome() {
     card.onclick = () => openDashboard(d.id);
     box.appendChild(card);
   }
+  renderUpcoming(); renderRecent();
   window.scrollTo(0, 0);
   syncBack();
 }
@@ -2835,9 +2907,15 @@ function openDashboard(id) {
   STATE.view = "dash"; STATE.dash = id; STATE.field = ""; STATE.value = null; STATE.q = ""; STATE.limit = 60;
   STATE.sort = "new"; $("q").value = "";
   const d = dashOf();
+  const lastField = (prefs.get("fields", {}))[id];
+  if (lastField && d.fields.some(f => f.id === lastField && !f.deleted && f.type !== "secret")) {
+    STATE.field = lastField; STATE.sort = "asc";
+  }
   $("homeView").classList.add("hidden"); $("dashView").classList.remove("hidden");
   $("dashTools").classList.remove("hidden"); $("backBtn").classList.remove("hidden");
-  $("logo").textContent = initials(d.name); $("title").textContent = d.name;
+  const logo = $("logo"); logo.textContent = dashIcon(d);
+  logo.style.background = `linear-gradient(135deg, ${dashColor(d)}, ${dashColor(d)}bb)`;
+  logo.style.fontSize = d.icon ? "21px" : ""; $("title").textContent = d.name;
   const n = RECS.filter(r => r.dash.id === id).length;
   $("sub").textContent = `${n} record${n === 1 ? "" : "s"}`;
   renderFieldChips(); renderTools(); renderList();
@@ -2862,6 +2940,7 @@ const FIELD_LABELS = { text: "Text", longtext: "Notes", number: "123", currency:
 
 function chooseField(id) {
   STATE.field = id; STATE.value = null; STATE.limit = 60;
+  const mem = prefs.get("fields", {}); mem[STATE.dash] = id; prefs.set("fields", mem);
   const f = fieldOf();
   if (f && STATE.sort === "new") STATE.sort = "asc";         // sort by the chosen field
   if (!f && (STATE.sort === "asc" || STATE.sort === "desc")) STATE.sort = "new";
@@ -3002,6 +3081,7 @@ function copyText(t) {
 }
 function openRecord(r) {
   OPEN_REC = r;
+  prefs.set("recent", [r.rec.id, ...prefs.get("recent", []).filter(x => x !== r.rec.id)].slice(0, 8));
   $("rTitle").textContent = r.title;
   $("rSub").textContent = r.dash.name;
   const body = $("rBody"); body.textContent = "";
@@ -3009,9 +3089,22 @@ function openRecord(r) {
     const row = el("div", "frow"), label = el("div", "flabel"), v = r.rec.values[f.id];
     label.appendChild(el("span", "", f.name));
     row.appendChild(label);
+    const hint = f.hint ? el("div", "hint", f.hint) : null;
     if (f.type === "attachments") {
       const files = r.files.filter(x => x.field_id === f.id);
       if (!files.length) row.appendChild(el("div", "fval emptyv", "No files"));
+      const imgs = files.filter(x => kindOf(x.name) === "IMG" && x.tg_msg_id && (x.size || 0) <= THUMB_MAX
+                                     && !/\.(svg|heic)$/i.test(x.name));
+      if (imgs.length) {
+        const grid = el("div", "thumbs");
+        for (const x of imgs) {
+          const t = el("button", "thumb", "Tap to show");
+          t.onclick = (ev) => { ev.stopPropagation(); loadThumb(x, t, () => openViewer({ f: x, rec: r.rec, dash: r.dash, field: f, details: [] })); };
+          if (THUMBS.has(x.id)) loadThumb(x, t, t.onclick);
+          grid.appendChild(t);
+        }
+        row.appendChild(grid);
+      }
       for (const x of files) {
         const b = el("button", "rfile");
         b.appendChild(fileIcon(x.name));
@@ -3042,6 +3135,7 @@ function openRecord(r) {
         label.appendChild(tools);
       }
     }
+    if (hint) row.appendChild(hint);
     body.appendChild(row);
   }
   $("rFoot").textContent = `Created ${fmtStamp(r.rec.created)} · Last changed ${fmtStamp(r.rec.updated)}`;
@@ -3049,6 +3143,114 @@ function openRecord(r) {
   body.scrollTop = 0;
   syncBack();
 }
+/* Image thumbnails: fetched and decrypted only when tapped, kept in memory until the vault locks */
+const THUMB_MAX = 4 * 1024 * 1024, THUMBS = new Map();
+async function loadThumb(x, node, openFull) {
+  if (THUMBS.has(x.id)) { show(THUMBS.get(x.id)); return; }
+  node.textContent = ""; node.appendChild(el("div", "spinner"));
+  try {
+    const raw = await tgDownload(x.tg_msg_id, () => {});
+    const data = x.enc ? await decrypt(raw) : raw;
+    const ext = (x.name.split(".").pop() || "").toLowerCase();
+    const url = URL.createObjectURL(new Blob([data], { type: MIME[ext] || "image/jpeg" }));
+    THUMBS.set(x.id, url); show(url);
+  } catch (e) { node.textContent = "Could not load"; }
+  function show(url) { node.textContent = ""; node.style.backgroundImage = `url("${url}")`; node.onclick = (ev) => { ev.stopPropagation(); openFull(); }; }
+}
+function clearThumbs() { for (const u of THUMBS.values()) URL.revokeObjectURL(u); THUMBS.clear(); }
+
+/* Upcoming: Date fields that have a reminder in the desktop program */
+function dueText(days) {
+  if (days === 0) return "today"; if (days === 1) return "tomorrow"; if (days === -1) return "yesterday";
+  return days > 0 ? `in ${days} days` : `${-days} days ago`;
+}
+function upcomingItems() {
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const out = [];
+  for (const r of RECS) for (const f of r.fields) {
+    const win = parseInt(f.remind_days || 0, 10), v = r.rec.values[f.id];
+    if (f.type !== "date" || !win || !/^\d{4}-\d{2}-\d{2}$/.test(v || "")) continue;
+    const [y, m, d] = v.split("-").map(Number);
+    const days = Math.round((new Date(y, m - 1, d) - today) / 86400000);
+    if (days >= -30 && days <= Math.max(90, win)) out.push({ r, f, v, days, due: days <= win });
+  }
+  return out.sort((a, b) => a.days - b.days);
+}
+function renderUpcoming() {
+  const box = $("upcoming"); box.textContent = "";
+  const items = upcomingItems().filter(i => i.due || i.days <= 30).slice(0, 5);
+  if (!items.length) return;
+  box.appendChild(el("div", "section", "⏰ Coming up"));
+  for (const it of items) {
+    const b = el("button", "remind" + (it.days < 0 ? " over" : it.due ? "" : " later"));
+    const m = el("div", "fmeta");
+    m.appendChild(el("span", "fname", it.r.title));
+    m.appendChild(el("span", "fsub", `${dashIcon(it.r.dash)} ${it.r.dash.name} · ${it.f.name} ${fmtDate(it.v)}`));
+    b.appendChild(m); b.appendChild(el("span", "when", dueText(it.days)));
+    b.onclick = () => openRecord(it.r);
+    box.appendChild(b);
+  }
+}
+function renderRecent() {
+  const box = $("recentBox"); box.textContent = "";
+  const byId = new Map(RECS.map(r => [r.rec.id, r]));
+  const list = prefs.get("recent", []).map(id => byId.get(id)).filter(Boolean).slice(0, 5);
+  if (!list.length) return;
+  box.appendChild(el("div", "section", "Recently opened"));
+  for (const r of list) {
+    const b = el("button", "recent");
+    const dot = el("span", "dot"); dot.style.background = dashColor(r.dash); b.appendChild(dot);
+    const m = el("div", "fmeta");
+    m.appendChild(el("span", "fname", r.title));
+    m.appendChild(el("span", "fsub", `${dashIcon(r.dash)} ${r.dash.name}`));
+    b.appendChild(m); b.appendChild(el("span", "chev", "›"));
+    b.onclick = () => openRecord(r);
+    box.appendChild(b);
+  }
+}
+
+/* First use: three short tips */
+const TOUR = [
+  ["🗂️", "Pick a dashboard", "Your dashboards are the same as in the desktop program – each with its icon and colour."],
+  ["🔎", "Then a field, then search", "Choose a field (or All fields) and type – amounts work with or without commas, dates as dd-mm-yyyy."],
+  ["📎", "Open records and files", "Tap a record to see every field. Files are fetched from the group and decrypted only on this phone."],
+  ["⟳", "Stay current", "Pull down (or tap ⟳) to load the latest list. The vault locks after 5 minutes in the background."],
+];
+function showTour(i = 0) {
+  if (i >= TOUR.length) { $("tour").classList.add("hidden"); prefs.set("tour", 1); return; }
+  const [icon, title, text] = TOUR[i];
+  $("tourIcon").textContent = icon; $("tourTitle").textContent = title; $("tourText").textContent = text;
+  $("tourDots").textContent = TOUR.map((_, j) => j === i ? "●" : "○").join("");
+  $("tourNext").textContent = i === TOUR.length - 1 ? "Start" : "Next";
+  $("tourNext").onclick = () => showTour(i + 1);
+  $("tour").classList.remove("hidden");
+}
+$("tourSkip").onclick = () => showTour(TOUR.length);
+
+/* Pull to refresh (at the top of the list) */
+(function () {
+  let y0 = null, pulled = 0, busy = false;
+  const ptr = () => $("ptr");
+  addEventListener("touchstart", (e) => {
+    y0 = (window.scrollY <= 0 && KEYS && !OPEN_REC && !CURRENT && !busy) ? e.touches[0].clientY : null; pulled = 0;
+  }, { passive: true });
+  addEventListener("touchmove", (e) => {
+    if (y0 === null) return;
+    pulled = Math.max(0, e.touches[0].clientY - y0);
+    ptr().style.transform = `translate(-50%, ${Math.min(pulled, 90) - 48}px)`;
+    ptr().textContent = pulled > 70 ? "↻ Release to refresh" : "↓ Pull to refresh";
+  }, { passive: true });
+  addEventListener("touchend", async () => {
+    if (y0 === null) return;
+    y0 = null;
+    if (pulled > 70) {
+      busy = true; ptr().textContent = "Refreshing…"; ptr().style.transform = "translate(-50%, 20px)";
+      await $("reloadBtn").onclick(); busy = false;
+    }
+    ptr().style.transform = "translate(-50%, -48px)";
+  });
+})();
+
 function closeRecord() {
   $("recSheet").classList.add("hidden"); $("rBody").textContent = ""; OPEN_REC = null;
   syncBack();
@@ -3207,6 +3409,7 @@ $("unlockForm").onsubmit = async (e) => {
     $("key").value = ""; status("");
     $("lock").classList.add("hidden"); $("vault").classList.remove("hidden");
     haptic("success");
+    if (!prefs.get("tour", 0)) showTour(0);
   } catch (ex) {
     KEYS = null;
     err.textContent = ex.message === "wrong-key" ? "Wrong vault key." : friendly(ex);
@@ -3222,7 +3425,7 @@ $("forgetBtn").onclick = async () => {
   await prepareLock(); toast("Saved Telegram details removed from this device.");
 };
 $("lockBtn").onclick = () => {
-  closeViewer(); closeRecord(); KEYS = null; VAULT = null; RECS = []; RAW_LIST = null; $("results").textContent = "";
+  closeViewer(); closeRecord(); clearThumbs(); KEYS = null; VAULT = null; RECS = []; RAW_LIST = null; $("results").textContent = "";
   $("dashList").textContent = ""; STATE.view = "home"; STATE.dash = ""; syncBack();
   $("vault").classList.add("hidden"); $("lock").classList.remove("hidden"); prepareLock(); $("key").focus();
 };
